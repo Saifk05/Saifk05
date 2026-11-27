@@ -6,7 +6,7 @@ I build and maintain software that helps businesses streamline operations, autom
 
 Currently working as an **Independent Freelance Full-Stack Developer**, delivering business software and maintaining applications used by real customers.
 
-📍 India · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali-kalkeri-portfolio.vercel.app/) · [Email](mailto:kalkerisaif@gmail.com)
+📍 India · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali.atnav.in/) · [Email](mailto:kalkerisaif@gmail.com)
 
 ## Technical Expertise
 
