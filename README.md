@@ -1,113 +1,113 @@
 # Hi, I'm Saifali Kalkeri 👋
 
-### Full Stack Developer | Backend Engineering | System Design | Workflow Automation
+### Full-Stack Software Developer | Backend Engineering | SaaS Development | Business Automation
 
-I build **scalable backend systems, real-time applications, and automation platforms** that solve complex operational problems.
+I build and maintain software that helps businesses streamline operations, automate workflows, and manage data effectively. My experience spans backend engineering, responsive web applications, multi-tenant SaaS platforms, third-party integrations, and production deployments.
 
-My work focuses on designing reliable APIs, backend architectures, workflow engines, and data-driven systems using **Node.js, TypeScript, Java, React, Angular, and PostgreSQL**.
+Currently working as an **Independent Freelance Full-Stack Developer**, delivering business software and maintaining applications used by real customers.
 
-📍 Bengaluru, India
+📍 India · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali-kalkeri-portfolio.vercel.app/) · [Email](mailto:kalkerisaif@gmail.com)
 
----
+## Technical Expertise
 
-## 👨‍💻 About Me
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, TypeScript, JavaScript, Python, SQL |
+| Backend | Spring Boot, Node.js, Express.js, NestJS, REST APIs |
+| Frontend & Mobile | Angular, React.js, Ionic, React Native, Next.js, HTML, CSS |
+| Databases | PostgreSQL, MongoDB, Firebase, Supabase |
+| Architecture & Security | Multi-tenant architecture, JWT, RBAC, OOP, database design, API architecture |
+| Deployment & Tools | Git, GitHub, Postman, Linux, Docker, Vercel, AWS, Bluehost |
+| Additional Familiarity | Redis, Jenkins, GitHub Actions, Prisma ORM |
 
-* ⚙️ Design and build **scalable backend architectures and distributed workflows**
-* 🔗 Develop production-ready **REST APIs, integrations, and real-time systems**
-* 🏗️ Build end-to-end platforms from **system design and database architecture to deployment**
-* 🔐 Implement **authentication, authorization, RBAC, and secure API architectures**
-* 🔄 Engineer **workflow automation and orchestration systems** for complex business operations
-* 📊 Design efficient **PostgreSQL data models and backend services** for growing applications
-* ☁️ Deploy and operate applications across modern cloud platforms
-* 🎯 Focus on **maintainability, scalability, performance, and measurable business impact**
+## Featured Engineering Projects
 
----
+### [Fabric Flow CRM](https://fabricflow.dailyapps.work/)
+**Multi-Tenant Laundry Management SaaS**  
+Angular · Ionic · Java · Spring Boot · PostgreSQL
 
-## 🛠️ Technical Expertise
+- Developed a multi-tenant platform covering customer management, walk-in orders, garment services, pricing, billing, payments, and operational reporting.
+- Implemented REST APIs, JWT authentication, role-based access control, tenant isolation, and configurable business-level feature flags.
+- Built configurable GST settings, receipt policies, garment tagging, weight-based laundry workflows, and storage-label functionality.
+- Maintained production deployments and supported tenant onboarding and data migration.
+- Supported six subscribed laundry businesses as of November 2026.
 
-### Backend Engineering
+**Production data snapshot — November 2026**
 
-Node.js • Express.js • Java • Spring Boot • REST APIs • Real-Time Systems • API Integrations
+| Orders | Order items | Customers | Payments |
+| ---: | ---: | ---: | ---: |
+| 1,840 | 4,663 | 970 | 1,385 |
 
-### Frontend & Mobile
+### [Opportunity Flow](https://opportunityflow.org/)
+**Resume-Based Job Discovery Platform**  
+React.js · Java · Spring Boot
 
-React.js • Next.js • Angular • Ionic • React Native
+- Developed a job discovery application using resume-derived keywords and job-opening data.
+- Integrated external job data sources to streamline opportunity discovery.
+- Built a responsive frontend and backend services for search and matching workflows.
 
-### Languages
+### Sales CRM
+**Lead Management & Sales Workflow Automation — In Development**  
+Angular · Ionic · Node.js · Express.js · MongoDB · TypeScript
 
-TypeScript • JavaScript • Java • Python
+- Developing a mobile-first CRM for lead management, sales calling, follow-ups, and demo scheduling.
+- Designed authentication, role-based access, lead status tracking, and API-driven workflows.
 
-### Databases & Data Layer
+### Manufacturing Procurement Automation Platform
 
-PostgreSQL • MongoDB • Firebase • Prisma ORM
+- Developed vendor matching, RFQ, quotation, and procurement coordination workflows.
+- Designed orchestration for CNC machining, sheet metal fabrication, and 3D printing processes.
+- Built WhatsApp-first coordination workflows and centralized operational tracking.
 
-### Architecture & Engineering
+### DAT Load Extractor & Freight Automation Platform
 
-System Design • RBAC • Authentication • Workflow Orchestration • Database Design • API Architecture
+- Developed browser-based load extraction and backend synchronization workflows for freight operations.
+- Implemented authentication and user-specific workflows for multi-user environments.
+- Automated repetitive data collection and freight coordination tasks.
 
-### Cloud & Developer Tools
+### Geo-Based Order Allocation System
 
-AWS • Vercel • Render • Git • GitHub • Postman
+- Developed logistics workflows supporting 50+ delivery agents.
+- Implemented geo-based assignment, FIFO allocation, OTP verification, and delivery tracking.
 
----
+## Selected Client Websites
 
-## 🚀 Featured Engineering Projects
+|                        Project                       |                Description          |
+|                         ---                          |                      ---            |
+| [Fabric Luxury Shine](https://fabricluxuryshine.in/) | Responsive laundry business website |
+| [MSM Enterprises](https://www.msmenterprises.in/) | Business website |
+| [Clarity Menu](https://www.claritymenu.com/) | Web project |
+| [ATNAV](https://www.atnav.in/) | Technology services website |
 
-### 🔹 Manufacturing Procurement Automation Platform
+## Engineering Approach
 
-Designed and developed an **end-to-end procurement automation platform** for manufacturing operations.
+- Keep business-critical rules and calculations on the backend.
+- Design explicit API contracts, maintainable modules, and reliable database models.
+- Enforce tenant boundaries and authorization in backend services.
+- Prioritize data integrity, transactional consistency, and secure configuration.
+- Build reusable UI components and responsive, accessible application workflows.
+- Document setup, build, testing, deployment, and troubleshooting procedures.
 
-* Engineered automated **vendor matching, RFQ, quotation, and order lifecycle workflows**
-* Designed backend orchestration for **CNC machining, sheet metal fabrication, and 3D printing**
-* Built **WhatsApp-first operational workflows** for vendor and procurement coordination
-* Structured scalable backend services to manage complex multi-stage manufacturing processes
-* Reduced manual coordination through automated workflow execution and centralized operational tracking
+## Experience
 
----
+|                Role                        |      Period         |
+|                ---                         |         ---         |
+| Independent Freelance Full-Stack Developer | Feb 2026 – Present  |
+| Full-Stack Developer Intern — Aarambh.Tech | Sep 2025 – Jan 2026 |
+| Intern — Mixedwash                         | May 2025 – Sep 2025 |
+| Intern — EmaxLabz Solution                 | Jan 2025 – May 2025 |
 
-### 🔹 DAT Load Extractor & Freight Automation Platform
+## Education
 
-Built a **real-time freight workflow automation system** integrating browser-based data extraction with centralized backend services.
+**Bachelor's in Computer Science** — KLE Technological University, 2025  
+**Diploma in Computer Science** — C. I. Munavalli Polytechnic, 2022
 
-* Engineered real-time load extraction workflows from the **DAT Load Board**
-* Built backend synchronization pipelines for multi-user environments
-* Implemented authentication and user-specific operational workflows
-* Automated repetitive freight operations, reducing manual effort by approximately **80%**
-* Designed the system for reliable synchronization between browser extensions and backend services
+## Currently Exploring
 
----
+Backend system design · Distributed workflows · Database optimization · SaaS architecture · Automated testing · CI/CD
 
-### 🔹 Geo-Based Order Allocation System
+## Connect
 
-Developed a **real-time logistics and delivery allocation platform** supporting 50+ delivery agents.
+Open to full-stack and backend engineering opportunities, freelance software development, and technical collaborations.
 
-* Designed automated geo-based order assignment workflows
-* Implemented **FIFO-based allocation logic** for efficient order distribution
-* Built OTP-based delivery verification and operational tracking
-* Developed backend APIs for real-time delivery lifecycle management
-* Improved visibility and coordination across delivery operations
-
----
-
-## 🏆 Engineering Highlights
-
-* ⚡ Built automation systems that reduced repetitive operational work by up to **80%**
-* 📦 Developed logistics platforms supporting **50+ delivery agents**
-* 🏗️ Designed applications across the complete lifecycle — **architecture, backend, frontend, database, integrations, and deployment**
-* 🔄 Built workflow-driven platforms for **manufacturing, logistics, procurement, and operational automation**
-* 🔐 Experienced with **authentication, RBAC, API security, and multi-user systems**
-* 🚀 Strong focus on turning complex business processes into **scalable software systems**
-
----
-
-## 🎯 Currently Focused On
-
-Backend Architecture • System Design • Distributed Workflows • API Engineering • Real-Time Systems • Workflow Automation • Scalable SaaS Platforms
-
----
-
-## 📫 Connect With Me
-
-🔗 LinkedIn: https://www.linkedin.com/in/saif-kalkeri
-🌐 Portfolio: https://saifali-kalkeri-portfolio.vercel.app/
-📧 Email: [kalkerisaif@gmail.com](mailto:kalkerisaif@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali-kalkeri-portfolio.vercel.app/) · [Email](mailto:kalkerisaif@gmail.com)
