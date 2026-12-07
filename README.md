@@ -6,8 +6,13 @@ I’m a full-stack developer and co-founder of **Fabric Flow CRM**. I build APIs
 
 I work with **Java, Spring Boot, and Node.js** on the backend and build web and mobile interfaces with **Angular, Ionic, and React**. My work includes REST APIs, PostgreSQL data models, tenant isolation, and role-based access.
 
-- **[Fabric Flow CRM](https://saifali.atnav.in/projects/fabric-flow-crm)** — I built the Spring Boot APIs for laundry orders, billing, and payments and implemented tenant isolation and staff permissions.
-- **[Opportunity Flow](https://saifali.atnav.in/projects/opportunity-flow)** — I built the React interface and integrated it with a Spring Boot API for résumé-based job discovery across Greenhouse, Lever, and Ashby.
+### [Fabric Flow CRM](https://saifali.atnav.in/projects/fabric-flow-crm)
+
+I co-founded Fabric Flow CRM, a multi-tenant platform that helps laundry businesses manage orders, billing, payments, and reporting in one place.
+
+I designed the PostgreSQL data model and built the Spring Boot REST APIs for the order and billing workflows. I implemented tenant isolation so each business can access its own data, and role-based permissions so owners can control what staff members can do. I also supported production deployments and customer onboarding.
+
+**Tech stack** · Java, Spring Boot, PostgreSQL, Angular, and Ionic
 
 ## 💻 Tech stack
 
@@ -15,4 +20,6 @@ I work with **Java, Spring Boot, and Node.js** on the backend and build web and 
 
 ## 🌐 Socials
 
-[<kbd>Portfolio</kbd>](https://saifali.atnav.in/) &nbsp; [<kbd>Experience and résumé</kbd>](https://saifali.atnav.in/recruiter) &nbsp; [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/saif-kalkeri)
+[<kbd>Portfolio</kbd>](https://saifali.atnav.in/) &nbsp; [<kbd>Experience and résumé</kbd>](https://saifali.atnav.in/recruiter)
+
+**LinkedIn** · [https://www.linkedin.com/in/saif-kalkeri](https://www.linkedin.com/in/saif-kalkeri)
