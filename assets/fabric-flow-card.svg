@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="206" viewBox="0 0 880 206" role="img" aria-labelledby="title">
+<title id="title">Fabric Flow CRM</title>
+<defs><linearGradient id="bg"><stop stop-color="#172a29"/><stop offset="1" stop-color="#121a22"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a1e3d8" opacity=".19"/></pattern></defs>
+<rect x="1" y="1" width="878" height="204" rx="18" fill="url(#bg)" stroke="#285349"/>
+<path d="M25 39v46" stroke="#a1e3d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="625" y="22" width="222" height="158" rx="12" fill="url(#grid)"/>
+<g transform="translate(0 0)"><path d="M666 105l79 39 70-35-79-39z" fill="#101a1b"/><path d="M672 88l72 35 65-32v29l-65 34-72-37z" fill="#285349"/><path d="M744 123l65-32v29l-65 34z" fill="#1c3c36"/><path d="M672 88l72-36 65 39-65 32z" fill="#70bea8"/><path d="M685 70l60 29 53-27-60-32z" fill="#b2ebdc"/><path d="M685 70l60 29v9l-60-29z" fill="#559e8b"/><path d="M745 99l53-27v9l-53 27z" fill="#3a7d6e"/><path d="m708 66 23 12m-10-18 34 17m-21-23 34 17" stroke="#407b6c" stroke-width="3" stroke-linecap="round"/><circle cx="786" cy="113" r="20" fill="#17322d" stroke="#a1e3d8"/><path d="m778 113 5 5 11-12" stroke="#a1e3d8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#edf3f4">
+<text x="33" y="45" font-size="12" letter-spacing="1.45" font-weight="700" fill="#a1e3d8">CO-FOUNDER · BACKEND DEVELOPMENT</text>
+<text x="33" y="80" font-size="30" font-weight="700">Fabric Flow CRM</text>
+<text x="33" y="112" font-size="16" fill="#d2dfe4">Built the APIs for laundry orders, billing, and payments.</text>
+<text x="33" y="135" font-size="16" fill="#d2dfe4">Added tenant isolation and staff permissions.</text>
+<rect x="33" y="151" width="45" height="24" rx="7" fill="#285349"/><text x="41" y="167" font-size="12" fill="#f0f4fa">Java</text>
+<rect x="85" y="151" width="94" height="24" rx="7" fill="#285349"/><text x="93" y="167" font-size="12" fill="#f0f4fa">Spring Boot</text>
+<rect x="186" y="151" width="87" height="24" rx="7" fill="#285349"/><text x="194" y="167" font-size="12" fill="#f0f4fa">PostgreSQL</text>
+<rect x="280" y="151" width="66" height="24" rx="7" fill="#285349"/><text x="288" y="167" font-size="12" fill="#f0f4fa">Angular</text>
+<rect x="353" y="151" width="52" height="24" rx="7" fill="#285349"/><text x="361" y="167" font-size="12" fill="#f0f4fa">Ionic</text>
+<text x="847" y="181" text-anchor="end" font-size="13" font-weight="700" fill="#a1e3d8">View project ↗</text>
+</g>
+</svg>
