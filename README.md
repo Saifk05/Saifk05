@@ -16,10 +16,3 @@ I work with **Java, Spring Boot, and Node.js** on the backend and build web and 
 ## 🌐 Socials
 
 [<kbd>Portfolio</kbd>](https://saifali.atnav.in/) &nbsp; [<kbd>Experience and résumé</kbd>](https://saifali.atnav.in/recruiter) &nbsp; [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/saif-kalkeri)
-
-<details>
-<summary>3D contribution calendar</summary>
-
-[![3D snapshot of public GitHub contributions from December 2025 to December 2026](./assets/contributions-3d.svg)](https://github.com/Saifk05#js-contribution-activity-description)
-
-</details>
