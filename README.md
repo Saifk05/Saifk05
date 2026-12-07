@@ -20,6 +20,4 @@ I designed the PostgreSQL data model and built the Spring Boot REST APIs for the
 
 ## 🌐 Socials
 
-[<kbd>Portfolio</kbd>](https://saifali.atnav.in/) &nbsp; [<kbd>Experience and résumé</kbd>](https://saifali.atnav.in/recruiter)
-
-**LinkedIn** · [https://www.linkedin.com/in/saif-kalkeri](https://www.linkedin.com/in/saif-kalkeri)
+[<kbd>Portfolio</kbd>](https://saifali.atnav.in/) &nbsp; [<kbd>Experience and résumé</kbd>](https://saifali.atnav.in/recruiter) &nbsp; [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/saif-kalkeri)
