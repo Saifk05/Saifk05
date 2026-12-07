@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="208" viewBox="0 0 320 208" role="img" aria-labelledby="title">
+  <title id="title">Isometric backend stack</title>
+  <defs>
+    <linearGradient id="surface" x2="0.9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#DBF8F1"/>
+      <stop offset="1" stop-color="#A1E3D8"/>
+    </linearGradient>
+    <linearGradient id="side" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#354D49"/>
+      <stop offset="1" stop-color="#213430"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="318" height="206" rx="19" fill="#172220" stroke="#42645D" stroke-width="2"/>
+  <path d="M48 117 160 155 272 117M48 128 160 166 272 128M48 139 160 177 272 139" fill="none" stroke="#71988F" stroke-opacity=".28"/>
+  <path d="m48 130 112 38 112-38-112-38z" fill="#21332F" stroke="#55776F"/>
+  <g stroke="#52736C" stroke-linejoin="round">
+    <path d="m74 112 86 30 86-30v15l-86 30-86-30z" fill="url(#side)"/>
+    <path d="m160 142 86-30v15l-86 30z" fill="#476C62"/>
+    <path d="m74 91 86 30 86-30v13l-86 30-86-30z" fill="url(#side)"/>
+    <path d="m160 121 86-30v13l-86 30z" fill="#476C62"/>
+    <path d="m74 67 86 30 86-30v15l-86 30-86-30z" fill="#4B8F7E"/>
+    <path d="m160 97 86-30v15l-86 30z" fill="#6DB9A8"/>
+    <path d="m74 67 86-31 86 31-86 30z" fill="url(#surface)"/>
+  </g>
+  <path d="m136 62-13 5 13 5m48-10 13 5-13 5m-17-14-14 18" fill="none" stroke="#23554A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m87 103 20 7m-20 14 20 7" stroke="#A1E3D8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="229" cy="103" r="2.5" fill="#C9F7EC"/>
+  <circle cx="229" cy="126" r="2.5" fill="#C9F7EC"/>
+</svg>

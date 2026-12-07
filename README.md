@@ -1,113 +1,65 @@
-# Hi, I'm Saifali Kalkeri 👋
+# Saifali Kalkeri
 
-### Full-Stack Software Developer | Backend Engineering | SaaS Development | Business Automation
+<img align="right" src="./assets/backend-stack.svg" alt="Three mint and charcoal layers of an isometric software stack" width="240" height="155">
 
-I build and maintain software that helps businesses streamline operations, automate workflows, and manage data effectively. My experience spans backend engineering, responsive web applications, multi-tenant SaaS platforms, third-party integrations, and production deployments.
+**Full-stack developer focused on backend systems and SaaS.**
 
-Currently working as an **Independent Freelance Full-Stack Developer**, delivering business software and maintaining applications used by real customers.
+I build APIs, model business data, and ship web and mobile applications. I co-founded **Fabric Flow CRM**, a multi-tenant platform used by **6+ paying laundry businesses**.
 
-📍 India · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali.atnav.in/) · [Email](mailto:kalkerisaif@gmail.com)
+[Portfolio](https://saifali.atnav.in/) · [Experience & résumé](https://saifali.atnav.in/recruiter) · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Email](mailto:kalkerisaif@gmail.com)
 
-## Technical Expertise
+<br clear="both">
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, TypeScript, JavaScript, Python, SQL |
-| Backend | Spring Boot, Node.js, Express.js, NestJS, REST APIs |
-| Frontend & Mobile | Angular, React.js, Ionic, React Native, Next.js, HTML, CSS |
-| Databases | PostgreSQL, MongoDB, Firebase, Supabase |
-| Architecture & Security | Multi-tenant architecture, JWT, RBAC, OOP, database design, API architecture |
-| Deployment & Tools | Git, GitHub, Postman, Linux, Docker, Vercel, AWS, Bluehost |
-| Additional Familiarity | Redis, Jenkins, GitHub Actions, Prisma ORM |
+## Selected work
 
-## Featured Engineering Projects
+### [Fabric Flow CRM](https://saifali.atnav.in/projects/fabric-flow-crm)
 
-### [Fabric Flow CRM](https://fabricflow.dailyapps.work/)
-**Multi-Tenant Laundry Management SaaS**  
-Angular · Ionic · Java · Spring Boot · PostgreSQL
+Laundry operations SaaS covering orders, billing, payments, and reporting. I built Spring Boot REST APIs, implemented tenant isolation and staff permissions, and supported production deployments and customer onboarding.
 
-- Developed a multi-tenant platform covering customer management, walk-in orders, garment services, pricing, billing, payments, and operational reporting.
-- Implemented REST APIs, JWT authentication, role-based access control, tenant isolation, and configurable business-level feature flags.
-- Built configurable GST settings, receipt policies, garment tagging, weight-based laundry workflows, and storage-label functionality.
-- Maintained production deployments and supported tenant onboarding and data migration.
-- Supported six subscribed laundry businesses as of November 2026.
-
-**Production data snapshot — November 2026**
+**Stack:** Java · Spring Boot · PostgreSQL · Angular · Ionic
 
 | Orders | Order items | Customers | Payments |
 | ---: | ---: | ---: | ---: |
 | 1,840 | 4,663 | 970 | 1,385 |
 
-### [Opportunity Flow](https://opportunityflow.org/)
-**Resume-Based Job Discovery Platform**  
-React.js · Java · Spring Boot
+*Production snapshot from November 2026.* [Live product](https://fabricflow.dailyapps.work/)
 
-- Developed a job discovery application using resume-derived keywords and job-opening data.
-- Integrated external job data sources to streamline opportunity discovery.
-- Built a responsive frontend and backend services for search and matching workflows.
+### [Opportunity Flow](https://saifali.atnav.in/projects/opportunity-flow)
 
-### Sales CRM
-**Lead Management & Sales Workflow Automation — In Development**  
-Angular · Ionic · Node.js · Express.js · MongoDB · TypeScript
+A résumé-based job discovery app that brings together openings from Greenhouse, Lever, and Ashby. I built the React interface, integrated it with the Spring Boot backend, and helped deploy the application.
 
-- Developing a mobile-first CRM for lead management, sales calling, follow-ups, and demo scheduling.
-- Designed authentication, role-based access, lead status tracking, and API-driven workflows.
+### Geo-based order allocation · Aarambh.Tech
 
-### Manufacturing Procurement Automation Platform
+Built Node.js and Express APIs for automated task allocation across **50+ agents and 200+ daily orders**. The workflow included radius-based matching, FIFO assignment, delivery tracking, and OTP verification.
 
-- Developed vendor matching, RFQ, quotation, and procurement coordination workflows.
-- Designed orchestration for CNC machining, sheet metal fabrication, and 3D printing processes.
-- Built WhatsApp-first coordination workflows and centralized operational tracking.
+<details>
+<summary>More projects</summary>
 
-### DAT Load Extractor & Freight Automation Platform
+- **Sales CRM · In development.** Mobile-first lead management, follow-ups, and demo scheduling with Angular, Ionic, Express, and MongoDB.
+- **Manufacturing procurement.** Vendor matching, RFQs, quotes, and WhatsApp coordination for CNC machining, sheet metal fabrication, and 3D printing.
+- **Freight automation.** Browser-based DAT load extraction and backend synchronisation, with authentication and user-specific workflows.
+- **Client websites.** [Fabric Luxury Shine](https://fabricluxuryshine.in/), [MSM Enterprises](https://msmenterprises.in/), [Clarity Menu](https://claritymenu.com/), and [ATNAV](https://atnav.in/).
 
-- Developed browser-based load extraction and backend synchronization workflows for freight operations.
-- Implemented authentication and user-specific workflows for multi-user environments.
-- Automated repetitive data collection and freight coordination tasks.
+</details>
 
-### Geo-Based Order Allocation System
+## Technical skills
 
-- Developed logistics workflows supporting 50+ delivery agents.
-- Implemented geo-based assignment, FIFO allocation, OTP verification, and delivery tracking.
-
-## Selected Client Websites
-
-|                        Project                       |                Description          |
-|                         ---                          |                      ---            |
-| [Fabric Luxury Shine](https://fabricluxuryshine.in/) | Responsive laundry business website |
-| [MSM Enterprises](https://www.msmenterprises.in/) | Business website |
-| [Clarity Menu](https://www.claritymenu.com/) | Web project |
-| [ATNAV](https://www.atnav.in/) | Technology services website |
-
-## Engineering Approach
-
-- Keep business-critical rules and calculations on the backend.
-- Design explicit API contracts, maintainable modules, and reliable database models.
-- Enforce tenant boundaries and authorization in backend services.
-- Prioritize data integrity, transactional consistency, and secure configuration.
-- Build reusable UI components and responsive, accessible application workflows.
-- Document setup, build, testing, deployment, and troubleshooting procedures.
+| Area | Tools and practices |
+| --- | --- |
+| Backend | Java, Spring Boot, Node.js, Express.js, TypeScript, REST APIs |
+| Data and access | PostgreSQL, MongoDB, Supabase, multi-tenancy, JWT, role-based access |
+| Web and mobile | Angular, Ionic, React, Next.js, JavaScript |
+| Deployment and tooling | Docker, Linux, Git, GitHub, Postman, Vercel, Bluehost, Cloudinary |
 
 ## Experience
 
-|                Role                        |      Period         |
-|                ---                         |         ---         |
-| Independent Freelance Full-Stack Developer | Feb 2026 – Present  |
-| Full-Stack Developer Intern — Aarambh.Tech | Sep 2025 – Jan 2026 |
-| Intern — Mixedwash                         | May 2025 – Sep 2025 |
-| Intern — EmaxLabz Solution                 | Jan 2025 – May 2025 |
+| Role | Period |
+| --- | --- |
+| Independent Freelance Full-Stack Developer | Feb 2026–present |
+| Full-Stack Developer Intern · Aarambh.Tech | Sep 2025–Jan 2026 |
+| Intern · Mixedwash | May 2025–Sep 2025 |
+| Intern · EmaxLabz Solution | Jan 2025–May 2025 |
 
-## Education
+**Education:** Bachelor’s in Computer Science, KLE Technological University (2025) · Diploma in Computer Science, C. I. Munavalli Polytechnic (2022).
 
-**Bachelor's in Computer Science** — KLE Technological University, 2025  
-**Diploma in Computer Science** — C. I. Munavalli Polytechnic, 2022
-
-## Currently Exploring
-
-Backend system design · Distributed workflows · Database optimization · SaaS architecture · Automated testing · CI/CD
-
-## Connect
-
-Open to full-stack and backend engineering opportunities, freelance software development, and technical collaborations.
-
-[LinkedIn](https://www.linkedin.com/in/saif-kalkeri) · [Portfolio](https://saifali-kalkeri-portfolio.vercel.app/) · [Email](mailto:kalkerisaif@gmail.com)
+Open to full-stack and backend engineering roles.
