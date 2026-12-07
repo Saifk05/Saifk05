@@ -1,4 +1,4 @@
-![Saifali Kalkeri, full-stack developer focused on backend APIs and business software. Featured projects are Fabric Flow CRM and Opportunity Flow.](./assets/profile-dashboard.svg)
+![Saifali Kalkeri, full-stack developer focused on backend APIs and business software. Featured projects are Fabric Flow CRM and Opportunity Flow.](./assets/full-stack-architecture.svg)
 
 [Portfolio](https://saifali.atnav.in/) · [Experience and résumé](https://saifali.atnav.in/recruiter) · [LinkedIn](https://www.linkedin.com/in/saif-kalkeri)
 
