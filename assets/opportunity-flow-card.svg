@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="206" viewBox="0 0 880 206" role="img" aria-labelledby="title">
+<title id="title">Opportunity Flow</title>
+<defs><linearGradient id="bg"><stop stop-color="#1c2336"/><stop offset="1" stop-color="#121a22"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#becaff" opacity=".19"/></pattern></defs>
+<rect x="1" y="1" width="878" height="204" rx="18" fill="url(#bg)" stroke="#3c4d7a"/>
+<path d="M25 39v46" stroke="#becaff" stroke-width="3" stroke-linecap="round"/>
+<rect x="625" y="22" width="222" height="158" rx="12" fill="url(#grid)"/>
+<path d="M668 130l81 39 69-37-80-39z" fill="#111926"/><path d="M671 104l77 36 67-33v20l-67 36-77-39z" fill="#304166"/><path d="M748 140l67-33v20l-67 36z" fill="#24324f"/><path d="M671 104l68-35 76 38-67 33z" fill="#6983b8"/><path d="M691 53l67 32v47l-67-33z" fill="#a0b0e7" stroke="#c8d5ff"/><path d="M691 53l9-5 67 32-9 5z" fill="#d4dcfc"/><path d="M758 85l9-5v47l-9 5z" fill="#506393"/><path d="m702 68 43 21m-43-10 43 21m-43-10 30 15" stroke="#425582" stroke-width="2" stroke-linecap="round"/><circle cx="776" cy="100" r="21" fill="#233554" stroke="#bdcaff"/><circle cx="773" cy="97" r="7" fill="none" stroke="#d8e3ff" stroke-width="2.5"/><path d="m778 102 8 8" stroke="#d8e3ff" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#edf3f4">
+<text x="33" y="45" font-size="12" letter-spacing="1.45" font-weight="700" fill="#becaff">FRONTEND DEVELOPMENT · API INTEGRATION</text>
+<text x="33" y="80" font-size="30" font-weight="700">Opportunity Flow</text>
+<text x="33" y="112" font-size="16" fill="#d2dfe4">Built the React interface and integrated the Spring Boot API.</text>
+<text x="33" y="135" font-size="16" fill="#d2dfe4">Find jobs across Greenhouse, Lever, and Ashby using a résumé.</text>
+<rect x="33" y="151" width="52" height="24" rx="7" fill="#3c4d7a"/><text x="41" y="167" font-size="12" fill="#f0f4fa">React</text>
+<rect x="92" y="151" width="94" height="24" rx="7" fill="#3c4d7a"/><text x="100" y="167" font-size="12" fill="#f0f4fa">Spring Boot</text>
+<text x="847" y="181" text-anchor="end" font-size="13" font-weight="700" fill="#becaff">View project ↗</text>
+</g>
+</svg>
