@@ -4,17 +4,9 @@
 
 ### Selected work
 
-#### [Fabric Flow CRM](https://saifali.atnav.in/projects/fabric-flow-crm)
+[![Fabric Flow CRM. Co-founder and backend developer. Built laundry order, billing, and payment APIs with tenant isolation and staff permissions. Java, Spring Boot, PostgreSQL, Angular, and Ionic. View project.](./assets/fabric-flow-card.svg)](https://saifali.atnav.in/projects/fabric-flow-crm)
 
-I co-founded Fabric Flow and built Spring Boot APIs for laundry orders, billing, and payments. I implemented tenant isolation and staff permissions so each business could manage its own data and control access.
-
-`Java` · `Spring Boot` · `PostgreSQL` · `Angular` · `Ionic`
-
-#### [Opportunity Flow](https://saifali.atnav.in/projects/opportunity-flow)
-
-I built the React interface and connected it to a Spring Boot backend so people could discover jobs across Greenhouse, Lever, and Ashby using their résumés.
-
-`React` · `Spring Boot`
+[![Opportunity Flow. Built the React interface and integrated the Spring Boot API for résumé-based job discovery across Greenhouse, Lever, and Ashby. View project.](./assets/opportunity-flow-card.svg)](https://saifali.atnav.in/projects/opportunity-flow)
 
 ### Tools & frameworks
 
