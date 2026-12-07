@@ -7,6 +7,8 @@
 - [**Fabric Flow CRM**](https://saifali.atnav.in/projects/fabric-flow-crm) — Laundry operations software for managing orders, billing, and payments. Java, Spring Boot, PostgreSQL, Angular, and Ionic.
 - [**Opportunity Flow**](https://saifali.atnav.in/projects/opportunity-flow) — Résumé-based job discovery across Greenhouse, Lever, and Ashby. React and Spring Boot.
 
+[![3D snapshot of public GitHub contributions from December 2025 to December 2026](./assets/contributions-3d.svg)](https://github.com/Saifk05#js-contribution-activity-description)
+
 <details>
 <summary>Development toolkit</summary>
 
