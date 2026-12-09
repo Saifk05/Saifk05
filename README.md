@@ -16,7 +16,7 @@ I designed the PostgreSQL data model and built the Spring Boot REST APIs for the
 
 ## 💻 Tech stack
 
-![Java, Spring Boot, Node.js, Express, PostgreSQL, MongoDB, Supabase, JavaScript, TypeScript, HTML5, CSS3, Angular, React, Next.js, Ionic, Postman, Git, Docker, Cloudinary, and Bluehost](./assets/tech-stack-badges.svg)
+![Java, Spring Boot, Node.js, Express, PostgreSQL, MongoDB, Supabase, React Native, JavaScript, TypeScript, HTML5, CSS3, Angular, React, Next.js, Ionic, Postman, Git, Docker, Cloudinary, and Bluehost](./assets/tech-stack-badges.svg)
 
 ## 🌐 Socials
 
